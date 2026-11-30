@@ -8,13 +8,13 @@ development:
   <<: *default
   database: my_first_rails_app_development
 
-  test:
-    <<: *default
-    database: my_first_rails_app_test
+test:
+  <<: *default
+  database: my_first_rails_app_test
 
-  production:
-    primary:
-      <<: *default
-      database: my_fist_app_production
-      username: my_first_rails_app
-      password: <%= ENV["MY_FIRST_RAILS_APP_DATABASE_PASSWORD"] %>
+production:
+  primary:
+    <<: *default
+    database: my_first_rails_app_production
+    username: my_first_rails_app_development
+    password: <%= ENV["MY_FIRST_RAILS_APP_DATABASE_PASSWORD"] %>
