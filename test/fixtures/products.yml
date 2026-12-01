@@ -1,7 +1,11 @@
-# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+#Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  name: MyString
+  name: Test Product one
+  description: A test product for controller tests
+  price: 100.0
 
 two:
-  name: MyString
+  name: Test Product two
+  description: Another test product
+  price: 200.00

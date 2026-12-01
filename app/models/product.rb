@@ -1,4 +1,6 @@
 class Product < ApplicationRecord
-    validates :names, presence: true
+    has_one_attached :image
+
+    validates :name, presence: true
     validates :price, numericality: { greater_than: 0 }
 end

@@ -1,0 +1,40 @@
+<div class="page-header">
+  <h1><%= @product.name %></h1>
+  <p>Product details</p>
+</div>
+
+<div class="product-detail">
+  <% if @product.image.attached? %>
+    <%= image_tag @product.image,
+                  alt: @product.name,
+                  class: "product-detail-image" %>
+  <% else %>
+    <div class="product-image-placeholder">
+      <span>🛍️</span>
+    </div>
+  <% end %>
+
+  <div class="product-detail-content">
+    <h2><%= @product.name %></h2>
+
+    <p>
+      <%= @product.description.presence || "No description available." %>
+    </p>
+
+    <p class="product-price">
+      <% if @product.price.present? %>
+        <%= number_to_currency(@product.price, unit: "KSh ", precision: 2) %>
+      <% else %>
+        Price unavailable
+      <% end %>
+    </p>
+
+    <div class="form-actions">
+      <%= link_to "Edit Product", edit_product_path(@product),
+                  class: "button button-primary" %>
+
+      <%= link_to "Back to Products", products_path,
+                  class: "button button-secondary" %>
+    </div>
+  </div>
+</div>

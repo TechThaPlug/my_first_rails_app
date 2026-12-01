@@ -1,0 +1,29 @@
+<article class="product-card" id="<%= dom_id product %>">
+  <div class="product-image-placeholder">
+    <% if product.image.attached? %>
+      <%= image_tag product.image, alt: product.name, class: "product-image" %>
+    <% else %>
+      <span>🛍️</span>
+    <% end %>
+  </div>
+
+  <div class="product-card-content">
+    <h3><%= product.name %></h3>
+
+    <p class="product-description">
+      <%= product.description.presence || "No description available." %>
+    </p>
+
+    <div class="product-card-footer">
+      <p class="product-price">
+        <% if product.price.present? %>
+          <%= number_to_currency(product.price, unit: "KSh ", precision: 2) %>
+        <% else %>
+          Price unavailable
+        <% end %>
+      </p>
+
+      <%= link_to "View Details", product_path(product), class: "product-link" %>
+    </div>
+  </div>
+</article>
