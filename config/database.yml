@@ -15,6 +15,4 @@ test:
 production:
   primary:
     <<: *default
-    database: my_first_rails_app_production
-    username: my_first_rails_app_development
-    password: <%= ENV["MY_FIRST_RAILS_APP_DATABASE_PASSWORD"] %>
+    url: <%= ENV["DATABASE_URL"] %>
