@@ -34,7 +34,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Active Storage image processing
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.2"
 
 # PostgreSQL
 gem "pg", "~> 1.7"
