@@ -40,7 +40,7 @@ gem "image_processing", "~> 1.2"
 gem "pg", "~> 1.7"
 
 # Cloudinary image storage
-gem "cloudinary", "~> 2.0"
+gem "cloudinary", "~> 2.4"
 
 group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
